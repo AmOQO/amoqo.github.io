@@ -1,0 +1,98 @@
+نقشه مقالات سایت گابریست — نسخه V3
+===================================
+
+در این نسخه هر یک از موضوعات زیر در سه زبان فارسی، انگلیسی و عربی منتشر شده است.
+هر مقاله با توضیح ساده آغاز می‌شود و در پایان به تشخیص، شاخص‌های فنی و منابع علمی می‌رسد.
+
+01. چرا گیاه به کود نیاز دارد؟ راهنمای ساده تا تخصصی تغذیه گیاه
+    آدرس فارسی: blog/why-plants-need-fertilizer.html
+    انگلیسی: en/blog/why-plants-need-fertilizer.html
+    عربی: ar/blog/why-plants-need-fertilizer.html
+
+02. چه زمانی چه کودی لازم است؟ انتخاب کود بر اساس مرحله رشد گیاه
+    آدرس فارسی: blog/fertilizer-by-growth-stage.html
+    انگلیسی: en/blog/fertilizer-by-growth-stage.html
+    عربی: ar/blog/fertilizer-by-growth-stage.html
+
+03. قبل از خرید کود: آزمون خاک و برگ چه چیزی به ما می‌گویند؟
+    آدرس فارسی: blog/soil-leaf-testing-before-fertilizer.html
+    انگلیسی: en/blog/soil-leaf-testing-before-fertilizer.html
+    عربی: ar/blog/soil-leaf-testing-before-fertilizer.html
+
+04. چگونه برچسب کود و اعداد NPK را بخوانیم؟
+    آدرس فارسی: blog/reading-npk-fertilizer-label.html
+    انگلیسی: en/blog/reading-npk-fertilizer-label.html
+    عربی: ar/blog/reading-npk-fertilizer-label.html
+
+05. چهار اصل کوددهی درست: منبع، مقدار، زمان و محل مناسب
+    آدرس فارسی: blog/four-rights-nutrient-management.html
+    انگلیسی: en/blog/four-rights-nutrient-management.html
+    عربی: ar/blog/four-rights-nutrient-management.html
+
+06. نیتروژن و رشد سبز گیاه: کمبود، زیاده‌روی و تعادل
+    آدرس فارسی: blog/nitrogen-balanced-growth.html
+    انگلیسی: en/blog/nitrogen-balanced-growth.html
+    عربی: ar/blog/nitrogen-balanced-growth.html
+
+07. فسفر و رشد ریشه: چه زمانی اهمیت آن بیشتر می‌شود؟
+    آدرس فارسی: blog/phosphorus-roots-establishment.html
+    انگلیسی: en/blog/phosphorus-roots-establishment.html
+    عربی: ar/blog/phosphorus-roots-establishment.html
+
+08. پتاسیم، کیفیت میوه و تنش: چه ارتباطی دارند؟
+    آدرس فارسی: blog/potassium-fruit-quality-stress.html
+    انگلیسی: en/blog/potassium-fruit-quality-stress.html
+    عربی: ar/blog/potassium-fruit-quality-stress.html
+
+09. ریزمغذی‌های گیاه چیستند و چگونه کمبود آن‌ها را تشخیص دهیم؟
+    آدرس فارسی: blog/micronutrients-signs-and-diagnosis.html
+    انگلیسی: en/blog/micronutrients-signs-and-diagnosis.html
+    عربی: ar/blog/micronutrients-signs-and-diagnosis.html
+
+10. روی و بور در فروت‌ست: از گل‌دهی تا تشکیل میوه
+    آدرس فارسی: blog/zinc-boron-fruit-set.html
+    انگلیسی: en/blog/zinc-boron-fruit-set.html
+    عربی: ar/blog/zinc-boron-fruit-set.html
+
+11. کلسیم و بور برای کیفیت میوه: چه زمانی باید بررسی شوند؟
+    آدرس فارسی: blog/calcium-boron-fruit-quality.html
+    انگلیسی: en/blog/calcium-boron-fruit-quality.html
+    عربی: ar/blog/calcium-boron-fruit-quality.html
+
+12. هیومیک و فولویک اسید برای خاک: واقعاً چه کاری انجام می‌دهند؟
+    آدرس فارسی: blog/humic-fulvic-soil-health.html
+    انگلیسی: en/blog/humic-fulvic-soil-health.html
+    عربی: ar/blog/humic-fulvic-soil-health.html
+
+13. خاک شور و کوددهی: چرا تشخیص شوری قبل از انتخاب کود مهم است؟
+    آدرس فارسی: blog/saline-soil-and-fertilization.html
+    انگلیسی: en/blog/saline-soil-and-fertilization.html
+    عربی: ar/blog/saline-soil-and-fertilization.html
+
+14. تریکودرما و سلامت ریشه: کود زیستی دقیقاً چیست؟
+    آدرس فارسی: blog/trichoderma-root-zone-biology.html
+    انگلیسی: en/blog/trichoderma-root-zone-biology.html
+    عربی: ar/blog/trichoderma-root-zone-biology.html
+
+15. کوددهی خاکی، کودآبیاری یا محلول‌پاشی؟ انتخاب روش مصرف
+    آدرس فارسی: blog/foliar-soil-fertigation-methods.html
+    انگلیسی: en/blog/foliar-soil-fertigation-methods.html
+    عربی: ar/blog/foliar-soil-fertigation-methods.html
+
+16. تغذیه در گلخانه: نقش EC و pH در برنامه کوددهی
+    آدرس فارسی: blog/greenhouse-ec-ph-nutrition.html
+    انگلیسی: en/blog/greenhouse-ec-ph-nutrition.html
+    عربی: ar/blog/greenhouse-ec-ph-nutrition.html
+
+17. برنامه تغذیه باغ در طول فصل: از خواب تا پس از برداشت
+    آدرس فارسی: blog/orchard-seasonal-nutrition.html
+    انگلیسی: en/blog/orchard-seasonal-nutrition.html
+    عربی: ar/blog/orchard-seasonal-nutrition.html
+
+18. کود گیاهان آپارتمانی: راهنمای ساده برای خانه و نگاه تخصصی به گلدان
+    آدرس فارسی: blog/houseplants-fertilizer-care.html
+    انگلیسی: en/blog/houseplants-fertilizer-care.html
+    عربی: ar/blog/houseplants-fertilizer-care.html
+
+ایمیل عمومی تماس سایت: contact@fertilizer-gabrist.shop
+ایمیل دریافت فرم‌ها و درخواست‌ها: requests@fertilizer-gabrist.shop

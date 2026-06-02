@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# After choosing your domain, run: python configure_domain.py https://YOUR-DOMAIN
+
+ایمیل عمومی تماس سایت: contact@fertilizer-gabrist.shop
+ایمیل دریافت فرم‌ها و درخواست‌ها: requests@fertilizer-gabrist.shop
